@@ -31,9 +31,5 @@ pip install -r requirements.txt
 <img width="1920" height="1200" alt="ChatBot" src="https://github.com/user-attachments/assets/18d8a0c6-0858-44ba-8739-c4d9d553769d" />
 
 
-
-## 🎥 Demo
-(Add video link here)
-
 ## 🔗 Author
 Heena
