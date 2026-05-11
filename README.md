@@ -28,7 +28,8 @@ pip install -r requirements.txt
  python chatbot_gui.py
  
 ## 📷 Output
-(Add screenshot here)
+<img width="1920" height="1200" alt="ChatBot" src="https://github.com/user-attachments/assets/50c98879-5107-4e71-b984-90ebf3855e33" />
+
 
 ## 🎥 Demo
 (Add video link here)
